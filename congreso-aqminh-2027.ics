@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//AQMINH//Congreso 2027//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:congreso-2027@aqminh.org
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270912
+SUMMARY:Congreso AQMINH 2027
+DESCRIPTION:Primer Congreso Nacional de Cirugía de Mínima Invasión de Ho
+ nduras. https://aqminh.org/congreso
+LOCATION:San Pedro Sula\, Honduras
+URL:https://aqminh.org/congreso
+END:VEVENT
+END:VCALENDAR
